@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.panel {
+  width: min(620px, 100%);
+  background: white;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 11px 14px;
+  background: #0f766e;
+  color: white;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+  margin-top: 10px;
+  padding: 12px;
+}
+
+label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.info {
+  color: #0369a1;
+}
+
+.error {
+  color: #dc2626;
+}

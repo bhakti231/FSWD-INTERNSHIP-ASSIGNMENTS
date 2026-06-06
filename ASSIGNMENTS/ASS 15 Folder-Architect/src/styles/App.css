@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0fdfa;
+  color: #134e4a;
+}
+
+.header {
+  text-align: center;
+  padding: 34px 20px;
+  background: #ccfbf1;
+}
+
+.container {
+  width: min(980px, 90%);
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.user-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.user-card span {
+  color: #0f766e;
+  font-weight: bold;
+}

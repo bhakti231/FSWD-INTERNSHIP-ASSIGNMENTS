@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.tracker {
+  width: min(520px, 100%);
+  background: white;
+  border-radius: 8px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+button {
+  border: 1px solid #2563eb;
+  background: white;
+  color: #2563eb;
+  border-radius: 6px;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.active,
+button:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.result {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+}
